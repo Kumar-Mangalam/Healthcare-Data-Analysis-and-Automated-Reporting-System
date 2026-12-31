@@ -1,4 +1,4 @@
-# Data-visualization-of-COVID-19-using-python
+# Healthcare Data Analysis and Automated Reporting System
 This Python program allows users to explore and analyze a COVID-19 dataset using pandas, seaborn, and matplotlib. It provides an interactive menu to visualize trends, distributions, and correlations related to COVID-19 deaths in the U.S., with options to view breakdowns by age, sex, state, and time.
 
 If interactive mode isn't selected, the script automatically bombards you with a full set of graphs 😄
